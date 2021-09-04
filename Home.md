@@ -19,3 +19,5 @@ The flag can assume the following values:
 - red: the session is suspended, the driver must reduce speed and go in the pit lane.
 
 The user, typically a track judge, using the cloud application can monitor the status of the track and decide whether to change the flag of a sector.
+
+![monza-track-example](https://github.com/thorongil05/IoT-Project/blob/master/resources/monza-track.png)
