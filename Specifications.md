@@ -20,7 +20,7 @@ You can find a brief description of the use cases at the following link(<https:/
 
 ## System scheme and structure
 
-![Alt text](resources/project-structure.png?raw=true "Project Structure")
+![Alt text](https://github.com/thorongil05/IoT-Project/resources/project-structure-specification "Project Structure")
 
 The system will comprise the following components:
 
