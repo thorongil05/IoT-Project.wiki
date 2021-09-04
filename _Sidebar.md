@@ -1,8 +1,10 @@
-# My menu
+# Menu
 * [Home][home]
 * [Track Limit Node][techdocs]
 * [User manual][usermanual]
+* [CLI][cli]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/thorongil05/IoT-Project/wiki/Home
+[techdocs]: https://github.com/thorongil05/IoT-Project/Technical-documentation
+[usermanual]: https://github.com/thorongil05/IoT-Project/User-manual
+[cli]: https://github.com/thorongil05/IoT-Project/CLI
