@@ -10,4 +10,4 @@
 [track-limit-node]: https://github.com/thorongil05/IoT-Project/wiki/Track-Limit-Node
 [flag-node]: https://github.com/thorongil05/IoT-Project/wiki/Flag-Node
 [cli]: https://github.com/thorongil05/IoT-Project/wiki/Command-Line-Interface
-[specificaitons]: https://github.com/thorongil05/IoT-Project/wiki/Specifications
+[specifications]: https://github.com/thorongil05/IoT-Project/wiki/Specifications
