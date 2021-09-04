@@ -1,8 +1,8 @@
 # Menu
-* [Home][home]
-* [Track Limit Node][track-limit-node]
-* [Flag Node][flag-node]
-* [Command Line Interface][cli]
+1 - [Home][home]
+2 - [Track Limit Node][track-limit-node]
+3 - [Flag Node][flag-node]
+4 - [Command Line Interface][cli]
 
 [home]: https://github.com/thorongil05/IoT-Project/wiki/Home
 [track-limit-node]: https://github.com/thorongil05/IoT-Project/wiki/Track-Limit-Node
