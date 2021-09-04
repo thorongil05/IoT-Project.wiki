@@ -2,9 +2,9 @@
 * [Home][home]
 * [Track Limit Node][techdocs]
 * [User manual][usermanual]
-* [CLI][cli]
+* [Command Line Interface][cli]
 
 [home]: https://github.com/thorongil05/IoT-Project/wiki/Home
 [techdocs]: https://github.com/thorongil05/IoT-Project/Technical-documentation
 [usermanual]: https://github.com/thorongil05/IoT-Project/User-manual
-[cli]: https://github.com/thorongil05/IoT-Project/CLI
+[cli]: https://github.com/thorongil05/IoT-Project/Command-Line-Interface
