@@ -11,6 +11,7 @@ bool isCrossed() {
 }
 ```
 This function is called when the a timer is expired. The actual value of the timer is 10s.
+Since this resource is observable, a notification is sent every time the function returns true.
 
 ## Interface
 
