@@ -8,7 +8,9 @@ Using a POST request, a client can change the color of the flag providing the co
 
 
 ## Temporary Yellow Flag
+
 A mechanism providing temporary yellow flag is useful because typically in the motorsport the yellow flag becomes green or red after a while, basing on the situation and on the decisions of the judges. In this case, when a timer expires, the flag automatically becomes green. When a danger situation occurs, the judges must manually set the flag to red.
+If the color of the flag is changed to red during the temporary yellow flag duration, the flag does not become green at the expiration of the timer.
 
 In this node, there are two processes:
 
