@@ -10,6 +10,7 @@ bool isCrossed() {
     return p <= threshold;
 }
 ```
+This function is called when the a timer is expired. The actual value of the timer is 10s.
 
 ## Interface
 
