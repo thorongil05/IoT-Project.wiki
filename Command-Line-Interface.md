@@ -13,3 +13,27 @@ The system provides a menu, using it the user can:
 
 In the observing mode, the system starts to observes the track limits and prints in the console if a change has been perceived.
 Using this mode, the user can receive notifications when a track limit is crossed and consequently take a decision.
+
+When a track limit is crossed, a yellow flag is automatically triggered in all the flags in the same sector.
+
+## Model
+
+In the application, the flag and track limit entities are modeled in a taxonomy, because some properties are in common.
+The class Resource is the superclass with the following properties:
+
+- name
+- path
+- sector
+- ip
+- observable
+
+The class Flag inherits from Resource and add the following fields:
+
+- flagColor
+- seconds
+
+The class TrackLimit inherits from Resource.
+
+# Status
+
+The status of the registered and observable resources is maintained into three key-value data structure, using the name of the resource as key.
