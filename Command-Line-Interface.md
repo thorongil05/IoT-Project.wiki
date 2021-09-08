@@ -34,6 +34,6 @@ The class Flag inherits from Resource and add the following fields:
 
 The class TrackLimit inherits from Resource.
 
-# Status
+## Status
 
 The status of the registered and observable resources is maintained into three key-value data structure, using the name of the resource as key.
