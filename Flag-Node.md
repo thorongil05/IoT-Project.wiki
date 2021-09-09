@@ -18,4 +18,9 @@ In this node, there are two processes:
 - temporary_yellow_flag: this flag changes the yellow flag to green when a timer expires.
 
 The second process wait for a process event "POST_EVENT", triggered when the flag changes to yellow.
+
+'''cpp
+process_post(PROCESS_BROADCAST, POST_EVENT, NULL);
+'''
+
 The standard duration is 10 seconds.
