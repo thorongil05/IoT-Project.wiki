@@ -19,8 +19,36 @@ In this node, there are two processes:
 
 The second process wait for a process event "POST_EVENT", triggered when the flag changes to yellow.
 
-'''cpp
+In the res_flag.c file:
+```cpp
 process_post(PROCESS_BROADCAST, POST_EVENT, NULL);
-'''
+```
+
+In the flag.c file:
+```cpp
+PROCESS_THREAD(temporary_yellow_flag, ev, data) {
+	static struct etimer yellowFlagTimer;
+	PROCESS_BEGIN();
+
+	while (true) {
+		PROCESS_WAIT_EVENT();
+		if(ev == POST_EVENT) {
+			LOG_INFO("Temporarly Yellow Flag is set\n");
+			LOG_INFO("Duration: %d\n", yellowFlagDuration);
+			etimer_set(&yellowFlagTimer, yellowFlagDuration * CLOCK_SECOND);
+			actual_flag = 1;
+		}
+		bool isLedRed = (leds_get() & (LEDS_NUM_TO_MASK(LEDS_RED))) > 0;
+		if(etimer_expired(&yellowFlagTimer) && !isLedRed) {
+			LOG_INFO("Timer Expired: flag becomes again green\n");
+			leds_set(LEDS_NUM_TO_MASK(LEDS_GREEN));
+			actual_flag = 0;
+		} else if (etimer_expired(&yellowFlagTimer) && isLedRed) {
+			LOG_INFO("Led is red, the flag cannot become green again.\n");
+		}
+	}
+	PROCESS_END();
+}
+```
 
 The standard duration is 10 seconds.
